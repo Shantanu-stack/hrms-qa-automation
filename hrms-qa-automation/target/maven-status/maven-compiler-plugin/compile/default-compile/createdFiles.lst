@@ -1,0 +1,6 @@
+com\hrms\pages\LoginPage.class
+com\hrms\pages\EmployeePage.class
+com\hrms\utils\WaitUtils.class
+com\hrms\config\ConfigReader.class
+com\hrms\pages\DashboardPage.class
+com\hrms\driver\DriverFactory.class
