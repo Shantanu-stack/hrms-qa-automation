@@ -1,0 +1,7 @@
+target/
+.m2/
+test-output/
+.settings/
+.classpath
+.project
+*.log
