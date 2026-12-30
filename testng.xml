@@ -11,6 +11,7 @@
             <class name="com.hrms.tests.LoginTest"/>
             <class name="com.hrms.tests.EmployeeTest"/>
             <class name="com.hrms.api.EmployeeApiTest"/>
+            <class name="com.hrms.db.EmployeeDatabaseTest"/>
         </classes>
     </test>
 
