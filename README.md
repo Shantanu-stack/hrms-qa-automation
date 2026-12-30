@@ -42,6 +42,7 @@ An end-to-end QA automation framework for the OrangeHRM demo application using S
 - Git and GitHub
 - GitHub Actions
 
+![Build Status](https://github.com/Shantanu-stack/hrms-qa-automation/actions/workflows/ci.yml/badge.svg)
 ## Project Structure
 
 ```text
@@ -59,4 +60,4 @@ hrms-qa-automation
         └── ci.yml
 
 
-![Build Status](https://github.com/Shantanu-stack/hrms-qa-automation/actions/workflows/ci.yml/badge.svg)
+
