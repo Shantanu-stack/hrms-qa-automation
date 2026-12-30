@@ -57,3 +57,6 @@ hrms-qa-automation
 └── .github
     └── workflows
         └── ci.yml
+
+
+![Build Status](https://github.com/Shantanu-stack/hrms-qa-automation/actions/workflows/ci.yml/badge.svg)
